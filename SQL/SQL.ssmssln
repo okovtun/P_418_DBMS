@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# SQL Server Management Studio Solution File, Format Version 20.00
+VisualStudioVersion = 15.0.28307.421
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "SQL", "SQL\SQL.ssmssqlproj", "{69E7C8BB-7A09-4ADC-A3CC-0404448D5692}"
+EndProject
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "DDL", "DDL\DDL.ssmssqlproj", "{2D2A354A-9882-40C2-9200-3D5CFF19E472}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Default|Default = Default|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D641D1EA-3117-41BE-9598-485903F922F8}.Default|Default.ActiveCfg = Default
+		{69E7C8BB-7A09-4ADC-A3CC-0404448D5692}.Default|Default.ActiveCfg = Default
+		{2D2A354A-9882-40C2-9200-3D5CFF19E472}.Default|Default.ActiveCfg = Default
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {79099F3F-424F-47FE-A381-AC6829237FD7}
+	EndGlobalSection
+EndGlobal
