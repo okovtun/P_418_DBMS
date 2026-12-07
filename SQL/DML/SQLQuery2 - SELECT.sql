@@ -22,7 +22,11 @@ SELECT
 FROM	Students,Groups,Directions
 WHERE	direction	=	direction_id
 AND		[group]		=	group_id
-ORDER BY	group_name DESC,last_name
+AND		CONVERT(INT, DATEDIFF(HOUR, birth_date, GETDATE())/365.25/24) BETWEEN 30 AND 40
+ORDER BY birth_date DESC
+--AND		CONVERT(INT, DATEDIFF(HOUR, birth_date, GETDATE())/365.25/24) >= 30
+--AND		CONVERT(INT, DATEDIFF(HOUR, birth_date, GETDATE())/365.25/24) <= 40
+--ORDER BY	group_name DESC,last_name
 --		ASC  - Ascending  (В порядке возрастания)
 --		DESC - Descending (В порядке убывания)
 ;
