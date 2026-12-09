@@ -9,6 +9,8 @@ Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "DDL", "DDL\DDL.ssmssqlproj"
 EndProject
 Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "DML", "DML\DML.ssmssqlproj", "{6A540047-5FCC-48A7-9127-9C8CCECB6F4C}"
 EndProject
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "Transact-SQL", "Transact-SQL\Transact-SQL.ssmssqlproj", "{AADCE12C-3BF6-4520-89D0-9E51EF2A94A8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Default|Default = Default|Default
@@ -16,8 +18,9 @@ Global
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{69E7C8BB-7A09-4ADC-A3CC-0404448D5692}.Default|Default.ActiveCfg = Default
 		{2D2A354A-9882-40C2-9200-3D5CFF19E472}.Default|Default.ActiveCfg = Default
-		{A2850585-A7C3-42A2-92E6-00EA3C455537}.Default|Default.ActiveCfg = Default
 		{6A540047-5FCC-48A7-9127-9C8CCECB6F4C}.Default|Default.ActiveCfg = Default
+		{BEE6AC8F-BCC4-457B-9DF3-10EB67C55478}.Default|Default.ActiveCfg = Default
+		{AADCE12C-3BF6-4520-89D0-9E51EF2A94A8}.Default|Default.ActiveCfg = Default
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
