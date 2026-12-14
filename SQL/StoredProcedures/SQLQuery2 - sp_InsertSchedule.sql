@@ -18,7 +18,8 @@ BEGIN
 	--DECLARE @start_date	AS	DATE	= N'2025-03-03';
 	DECLARE @start_time	AS	TIME	= (SELECT start_time FROM Groups WHERE group_id=@group);
 	
-	DECLARE @lesson_number		AS	TINYINT =	0;
+	DECLARE @lesson_number		AS	TINYINT =	
+	(SELECT COUNT(lesson_id) FROM Schedule WHERE [group]=@group AND discipline=@discipline);
 	DECLARE @date		AS	DATE	= @start_date;
 	DECLARE @time		AS	TIME	= @start_time;
 	
