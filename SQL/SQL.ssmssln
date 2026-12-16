@@ -13,6 +13,8 @@ Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "Transact-SQL", "Transact-SQ
 EndProject
 Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "StoredProcedures", "StoredProcedures\StoredProcedures.ssmssqlproj", "{0B412EE5-8A84-4B7C-A0C9-B14CB1ED0855}"
 EndProject
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "Functions", "Functions\Functions.ssmssqlproj", "{7F6F4261-E123-475A-95BD-C2A2ED64DAD7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Default|Default = Default|Default
@@ -22,8 +24,9 @@ Global
 		{2D2A354A-9882-40C2-9200-3D5CFF19E472}.Default|Default.ActiveCfg = Default
 		{6A540047-5FCC-48A7-9127-9C8CCECB6F4C}.Default|Default.ActiveCfg = Default
 		{AADCE12C-3BF6-4520-89D0-9E51EF2A94A8}.Default|Default.ActiveCfg = Default
-		{E089FA1C-D347-4A46-BC4D-48F594137762}.Default|Default.ActiveCfg = Default
 		{0B412EE5-8A84-4B7C-A0C9-B14CB1ED0855}.Default|Default.ActiveCfg = Default
+		{158650D0-2ADC-4C1D-9624-7D536F8FC504}.Default|Default.ActiveCfg = Default
+		{7F6F4261-E123-475A-95BD-C2A2ED64DAD7}.Default|Default.ActiveCfg = Default
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
