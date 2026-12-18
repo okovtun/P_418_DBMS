@@ -11,12 +11,17 @@ CREATE OR ALTER PROCEDURE sp_GetNextLearningDate
 AS
 BEGIN
 	DECLARE @group_id	AS	INT		=	(SELECT group_id FROM Groups WHERE group_name=@group_name);
-	IF @date = N'1900-01-01' SET @date = IIF --Тернарный оператор
-	(
-		(SELECT MAX([date])	FROM Schedule	WHERE [group]=@group_id) IS NOT NULL,
-		(SELECT MAX([date])	FROM Schedule	WHERE [group]=@group_id),
-		(SELECT [start_date] FROM Groups	WHERE group_id=@group_id)
-	);
+	IF @date = N'1900-01-01'
+	--BEGIN
+		--PRINT @date;
+		SET @date = IIF --Тернарный оператор
+		(
+			(SELECT MAX([date])	FROM Schedule	WHERE [group]=@group_id) IS NOT NULL,
+			(SELECT MAX([date])	FROM Schedule	WHERE [group]=@group_id),
+			(SELECT [start_date] FROM Groups	WHERE group_id=@group_id)
+		);
+	--END
+	(SELECT [start_date] FROM Groups	WHERE group_id=@group_id);
 	PRINT @date;
 	DECLARE @day		AS	SMALLINT	=	DATEPART(WEEKDAY, @date);
 	DECLARE @next_day	AS	SMALLINT	=	dbo.GetNextLearningDay(@group_name, @date);
@@ -30,4 +35,4 @@ BEGIN
 END
 GO
 
-EXEC sp_GetNextLearningDate N'PD_321', N'2026-12-18';
+EXEC sp_GetNextLearningDate N'PV_211',DEFAULT--, N'2026-12-18';

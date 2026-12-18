@@ -7,7 +7,7 @@ ALTER PROCEDURE sp_InsertSchedule
 	@group_name			AS	NVARCHAR(10),
 	@discipline_name	AS	NVARCHAR(150),
 	@teacher_name		AS	NVARCHAR(50),
-	@start_date			AS	DATE
+	@start_date			AS	DATE = N'1900-01-01'
 AS
 BEGIN
 	--Тело хранимой процедуры
@@ -20,8 +20,20 @@ BEGIN
 	
 	DECLARE @lesson_number		AS	TINYINT =	
 	(SELECT COUNT(lesson_id) FROM Schedule WHERE [group]=@group AND discipline=@discipline);
-	DECLARE @date		AS	DATE	= @start_date;
-	DECLARE @time		AS	TIME	= @start_time;
+	
+	IF @start_date = N'1900-01-01' SET @start_date = (SELECT [start_date] FROM Groups WHERE group_name=@group_name)
+	DECLARE @date		AS	DATE	= IIF
+	(
+		(SELECT COUNT(lesson_id) FROM Schedule WHERE [group]=@group AND [date] = @start_date) < 2,
+		@start_date,
+		dbo.GetNextLearningDate(@group_name, @start_date)
+	);
+	DECLARE @time		AS	TIME	= IIF
+	(
+		(SELECT MAX([time]) FROM Schedule	WHERE [group]=@group AND [date]=@start_date) IS NULL,
+		@start_time,
+		DATEADD(MINUTE, 95, (SELECT MAX([time]) FROM Schedule	WHERE [group]=@group AND [date]=@start_date))
+	);
 	
 	WHILE	@lesson_number < @number_of_lessons
 	BEGIN
@@ -41,7 +53,8 @@ BEGIN
 			EXEC sp_InsertLesson @group, @discipline, @teacher, @date, @time OUTPUT, @lesson_number OUTPUT;
 			EXEC sp_InsertLesson @group, @discipline, @teacher, @date, @time OUTPUT, @lesson_number OUTPUT;
 
-			SET @date			= DATEADD(DAY, IIF(DATEPART(WEEKDAY, @date)=5, 3, 2), @date);
+--			SET @date			= DATEADD(DAY, IIF(DATEPART(WEEKDAY, @date)=5, 3, 2), @date);
+			SET @date			= dbo.GetNextLearningDate(@group_name, @date);
 			SET @time			= @start_time;
 	END
 END

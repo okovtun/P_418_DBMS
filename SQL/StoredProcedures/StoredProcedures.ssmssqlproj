@@ -34,6 +34,12 @@
           <AssociatedConnUserName />
           <FullPath>SQLQuery1 - sp_SelectSchedule.sql</FullPath>
         </FileNode>
+        <FileNode Name="SQLQuery2 - GetNextLearningDate DEBUG.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:DESKTOP-QHG18FL\SQLEXPRESS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>DESKTOP-QHG18FL\SQLEXPRESS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>SQLQuery2 - GetNextLearningDate DEBUG.sql</FullPath>
+        </FileNode>
         <FileNode Name="SQLQuery2 - sp_InsertLesson.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:DESKTOP-QHG18FL\SQLEXPRESS:True</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>DESKTOP-QHG18FL\SQLEXPRESS</AssociatedConnSrvName>

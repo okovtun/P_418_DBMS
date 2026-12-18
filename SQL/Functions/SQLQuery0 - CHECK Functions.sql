@@ -7,4 +7,4 @@ PRINT dbo.GetLastLearningDate(N'P_418');
 PRINT dbo.GetLastLearningDate(N'PV_211');
 --SELECT MAX([date]) FROM Schedule WHERE [group]=2;
 PRINT dbo.GetNextLearningDay(N'P_418', N'2026-12-21');
-PRINT dbo.GetNextLearningDate(N'P_418',N'2026-12-25');
+PRINT dbo.GetNextLearningDate(N'PV_211',DEFAULT);
