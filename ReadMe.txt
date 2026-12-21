@@ -7,6 +7,10 @@ https://learn.microsoft.com/en-us/sql/t-sql/data-types/data-types-transact-sql?v
 НАИЗУСТЬ:	https://www.ixbt.com/cpu/x86-cpu-faq-2006.shtml
 
 TODO:
+1. Написать функцию GetEasterDate(), которая принимает год,
+   и возвращает дату Пасхи в указанном году;
+
+IN PROGRESS:
 1. При выставлении расписания предусмотреть каникулы и праздничные дни;
 
 DONE:
