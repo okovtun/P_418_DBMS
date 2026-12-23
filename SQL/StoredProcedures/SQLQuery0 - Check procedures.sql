@@ -14,4 +14,12 @@ EXEC sp_InsertSchedule N'PU_211', N'Процедурное%C++', N'Олег', N'2022-09-05'
 EXEC sp_InsertSchedule N'PV_211', N'Процедурное%C++', N'Олег', DEFAULT
 EXEC sp_SelectSchedule
 
-SELECT COUNT(*) FROM Schedule;
+--SELECT COUNT(*) FROM Schedule;
+
+EXEC sp_AddAllHolidaysFor 2020;
+
+SELECT
+		[date]			AS	N'Дата',
+		holiday_name	AS	N'Праздник'
+FROM	DaysOFF
+JOIN	Holidays	ON	(holiday=holiday_id);
